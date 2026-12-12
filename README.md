@@ -16,7 +16,7 @@
 [<img src="https://github.com/LSPosed.png" height="20" alt="LSPosed">](https://github.com/LSPosed)
 ![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-FF4088?style=flat-square)
 [<img src="https://github.com/compose-miuix-ui.png" height="20" alt="Miuix">](https://github.com/compose-miuix-ui/miuix)
-![Miuix](https://img.shields.io/badge/Miuix-0.9.5--rc05-C9603F?style=flat-square)
+![Miuix](https://img.shields.io/badge/Miuix-0.9.5--rc06-C9603F?style=flat-square)
 
 </div>
 
@@ -31,7 +31,7 @@
 
 - **支持范围**：Android 13+（minSdk 33），实机适配 HyperOS 1.0 / 2.0 / 3.0 / 4.0（Android 13 ~ 17）
 - **LSPosed 作用域**：仅需勾选「系统框架 (`system`)」与「电量与性能 (`com.miui.powerkeeper`)」
-- **交互设计**：基于 [Miuix](https://github.com/compose-miuix-ui/miuix)（`0.9.5-rc05`）构建，支持液态玻璃悬浮底栏、玻璃顶栏、渐进式模糊、实时毛玻璃模糊、动态取色（Monet）、首次引导（OOBE）与桌面图标隐藏
+- **交互设计**：基于 [Miuix](https://github.com/compose-miuix-ui/miuix)（`0.9.5-rc06`）构建，支持液态玻璃悬浮底栏、玻璃顶栏、渐进式模糊、实时毛玻璃模糊、动态取色（Monet）、首次引导（OOBE）与桌面图标隐藏
 
 ## 界面预览
 
@@ -104,6 +104,12 @@
 ## 开源许可
 
 本项目基于 [GNU General Public License v3.0](LICENSE) 开源发布。
+
+## 致谢
+
+- 部分实现参考了**SMillet**
+- [**Miuix**](https://github.com/compose-miuix-ui/miuix)：界面组件、玻璃材质与导航组件。
+- [**libxposed API**](https://github.com/libxposed/api)：LSPosed 模块接口。
 
 ## 支持
 
